@@ -1,0 +1,737 @@
+.framer-sg1hlr>h1 {
+  color: #f4f1ee !important
+}
+
+.framer-21eoyi-container {
+  color: #f4f1ee !important;
+  font-family: "Suisse Int'l Regular", sans-serif !important;
+  font-size: clamp(2rem, 4.2vw, 3.6rem) !important;
+  letter-spacing: -0.025em !important;
+  line-height: 1.35 !important;
+  padding-top: 24px !important;
+  padding-bottom: 12px !important;
+  opacity: 1 !important;
+  filter: none !important;
+  transform: none !important;
+  transition: none !important;
+  overflow: visible !important
+}
+
+[data-framer-name="honey footer"] img,
+[data-framer-name="honey footer"] [data-framer-background-image-wrapper=true] {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+[data-framer-name="honey footer"] {
+  position: relative !important;
+}
+
+[data-framer-name="honey footer"]:after {
+  content: "Aditya";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-family: "Suisse Int'l", "Suisse Int'l Regular", sans-serif;
+  font-size: clamp(100px, 18vw, 468px);
+  font-weight: 400;
+  letter-spacing: -.04em;
+  line-height: .85;
+  color: #fff;
+  white-space: nowrap;
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+.framer-xui14e,
+.framer-17glkrh {
+  z-index: 0 !important;
+  pointer-events: none !important;
+  isolation: isolate !important;
+}
+
+[data-framer-name="noun-honey-6452526 1"] {
+  display: none !important
+}
+
+/* ============================================================================
+   HERO SECTION VISIBILITY & VIDEO PLAYBACK
+   ============================================================================ */
+.framer-sg1hlr {
+  opacity: 1 !important;
+  transform: translateX(-50%) !important;
+  visibility: visible !important;
+}
+
+.framer-wmlc43-container,
+[data-framer-name="intro vid"] {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+  display: block !important;
+}
+
+.framer-wmlc43-container video,
+[data-framer-name="intro vid"] video {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  object-fit: cover !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* ============================================================================
+   TECH STACK MARQUEE / TICKER STYLING
+   ============================================================================ */
+.framer-8fj3A .framer-1aa16oc,
+.framer-1aa16oc {
+  margin-top: 0 !important;
+  background-color: #000000 !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+.framer-8fj3A .framer-17w3s8l-container,
+.framer-17w3s8l-container,
+.framer-8fj3A .framer-1478zmn-container,
+.framer-1478zmn-container {
+  opacity: 1 !important;
+  z-index: 10 !important;
+}
+
+.framer-1478zmn-container section,
+.framer-17w3s8l-container section,
+[data-framer-name="Logos"] section,
+[data-framer-name="Logos"] ul {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.framer-1ip9akv p,
+.framer-11crj2s p,
+[data-framer-name="Title"] p {
+  color: rgba(255, 255, 255, 0.75) !important;
+  --framer-text-color: rgba(255, 255, 255, 0.75) !important;
+  letter-spacing: 0.1em !important;
+}
+
+.tech-ticker-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  height: 38px !important;
+  white-space: nowrap !important;
+  opacity: 1 !important;
+  transition: opacity 0.25s ease, transform 0.25s ease !important;
+  cursor: default !important;
+  padding: 0 12px !important;
+  flex-shrink: 0 !important;
+  color: #FFFFFF !important;
+}
+
+.tech-ticker-item:hover {
+  opacity: 1 !important;
+  transform: scale(1.08) !important;
+}
+
+.tech-ticker-item svg {
+  width: 22px !important;
+  height: 22px !important;
+  flex-shrink: 0 !important;
+  display: block !important;
+  color: #FFFFFF !important;
+  fill: currentColor !important;
+}
+
+.tech-ticker-name {
+  font-family: "Suisse Int'l Regular", "Suisse Int'l", sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.01em !important;
+  color: #FFFFFF !important;
+}
+
+.framer-1478zmn-container img,
+.framer-17w3s8l-container img,
+[data-framer-name="Logos"] img {
+  display: none !important;
+}
+
+/* ============================================================================
+   SEAMLESS SOLID BLACK BACKGROUND (NO ROUNDED CARD BOX)
+   ============================================================================ */
+.framer-8fj3A .framer-c7jse5,
+.framer-c7jse5 {
+  display: block !important;
+  background-color: #000000 !important;
+  border-radius: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+  top: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  position: absolute !important;
+  z-index: 1 !important;
+}
+
+.framer-8fj3A .framer-1ynro28,
+.framer-1ynro28 {
+  display: none !important;
+}
+
+/* ============================================================================
+   BIO SECTION (MATCHING REFERENCE IMAGE 2)
+   ============================================================================ */
+.framer-8fj3A .framer-1aa16oc,
+.framer-1aa16oc {
+  margin-top: 0 !important;
+  background-color: #000000 !important;
+  position: relative !important;
+  z-index: 10 !important;
+}
+
+.framer-8fj3A .framer-13t0uuc,
+.framer-13t0uuc {
+  padding: 0 !important;
+  background-color: #000000 !important;
+  position: relative !important;
+  z-index: 10 !important;
+}
+
+.framer-8fj3A .framer-k98sno,
+.framer-k98sno,
+.framer-8fj3A .framer-1jchrdn-container,
+.framer-1jchrdn-container {
+  display: none !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  pointer-events: none !important;
+}
+
+.framer-8fj3A .framer-1p4trsb,
+.framer-1p4trsb {
+  overflow: visible !important;
+  width: 100% !important;
+  height: 100vh !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  padding-right: clamp(24px, 8vw, 120px) !important;
+  padding-left: 0 !important;
+  background-color: #000000 !important;
+  position: sticky !important;
+  top: 0 !important;
+  box-sizing: border-box !important;
+  z-index: 10 !important;
+}
+
+.framer-8fj3A .framer-qiuhdt,
+.framer-qiuhdt {
+  overflow: visible !important;
+  padding: 0 !important;
+  width: 100% !important;
+  max-width: 580px !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  text-align: left !important;
+  margin-left: auto !important;
+  margin-right: 0 !important;
+  gap: 0 !important;
+  background-color: #000000 !important;
+}
+
+.framer-21eoyi-container,
+.framer-21eoyi-container p,
+.framer-21eoyi-container p.framer-text,
+.bio-text {
+  font-family: "Suisse Int'l", "Suisse Int'l Regular", sans-serif !important;
+  font-size: clamp(38px, 4.8vw, 58px) !important;
+  font-weight: 400 !important;
+  line-height: 1.12 !important;
+  letter-spacing: -0.03em !important;
+  text-align: left !important;
+  max-width: 580px !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+.framer-21eoyi-container {
+  width: 100% !important;
+  max-width: 580px !important;
+  overflow: visible !important;
+  padding: 0 !important;
+  background: transparent !important;
+  margin-left: auto !important;
+  margin-right: 0 !important;
+}
+
+.reveal-word {
+  display: inline !important;
+  color: rgba(255, 255, 255, 0.22) !important;
+  filter: none !important;
+  text-shadow: none !important;
+  transition: color 0.15s ease !important;
+  will-change: color !important;
+}
+
+.reveal-word.is-revealed {
+  color: #FFFFFF !important;
+  filter: none !important;
+  text-shadow: none !important;
+}
+
+/* ============================================================================
+   TECHNICAL TOOLKIT SECTION & PINNED SCROLL ANIMATION
+   ============================================================================ */
+.framer-1dtmlyd {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: relative !important;
+  z-index: 3 !important;
+  background-color: #000000 !important;
+  overflow: visible !important;
+  padding: 0 !important;
+  height: auto !important;
+}
+
+.framer-19r799c {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  pointer-events: none !important;
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  z-index: 1 !important;
+}
+
+.framer-1uw0yj2 {
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: sticky !important;
+  top: 0 !important;
+  left: 0 !important;
+  height: 100vh !important;
+  width: 100% !important;
+  pointer-events: none !important;
+}
+
+.framer-1dz1tan {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 0.85 !important;
+}
+
+.framer-1dz1tan img {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: right 40% !important;
+}
+
+.framer-8fj3A .framer-1b3t791,
+.framer-1b3t791 {
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important;
+  align-items: flex-start !important;
+  position: relative !important;
+  width: 100% !important;
+  max-width: 1440px !important;
+  height: 220vh !important;
+  margin: 0 auto !important;
+  padding: 0 clamp(24px, 4vw, 64px) !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
+  z-index: 5 !important;
+}
+
+.framer-8fj3A .framer-186ihio,
+.framer-186ihio {
+  position: sticky !important;
+  top: 0 !important;
+  height: 100vh !important;
+  width: 46% !important;
+  max-width: 520px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  padding: 100px 0 40px 0 !important;
+  z-index: 6 !important;
+  pointer-events: auto !important;
+  overflow: visible !important;
+  box-sizing: border-box !important;
+}
+
+.framer-8fj3A .framer-lsnn6p,
+.framer-lsnn6p {
+  position: absolute !important;
+  top: 40px !important;
+  left: clamp(24px, 4vw, 64px) !important;
+  right: clamp(24px, 4vw, 64px) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  z-index: 10 !important;
+  pointer-events: none !important;
+}
+
+.framer-8fj3A .framer-1b7ymg6,
+.framer-1b7ymg6 {
+  width: 100% !important;
+  height: 1px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.15) !important;
+  border-bottom: none !important;
+  border-left: none !important;
+  border-right: none !important;
+  margin: 0 !important;
+}
+
+.framer-8fj3A .framer-1dbnsno,
+.framer-1dbnsno {
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  gap: clamp(80px, 12vw, 180px) !important;
+}
+
+.framer-zm7eld p,
+.framer-ojm9zp p {
+  font-family: "GT Flexa Mono Trial", monospace !important;
+  font-size: 11px !important;
+  letter-spacing: 0.1em !important;
+  color: rgba(255, 255, 255, 0.45) !important;
+  text-transform: uppercase !important;
+  margin: 0 !important;
+}
+
+.framer-8fj3A .framer-1oiij8q,
+#left {
+  width: 100% !important;
+  max-width: 480px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 20px !important;
+  position: relative !important;
+  z-index: 8 !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+.framer-8fj3A .framer-1ota435,
+.framer-1ota435,
+.framer-8fj3A .framer-1i05wty,
+.framer-1i05wty {
+  width: 100% !important;
+  height: auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  overflow: visible !important;
+}
+
+#left h2,
+.framer-1dnwram h2 {
+  font-family: "Suisse Int'l", "Suisse Int'l Regular", sans-serif !important;
+  font-size: clamp(34px, 4vw, 52px) !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.02em !important;
+  color: #FFFFFF !important;
+  font-weight: 400 !important;
+  margin: 0 !important;
+}
+
+#left p,
+.framer-1nx9woo p {
+  font-family: "Suisse Int'l", "Suisse Int'l Regular", sans-serif !important;
+  font-size: 14.5px !important;
+  line-height: 1.6 !important;
+  color: rgba(255, 255, 255, 0.72) !important;
+  max-width: 440px !important;
+  margin: 0 !important;
+}
+
+.framer-8fj3A .framer-v6pz5o,
+.framer-v6pz5o {
+  margin-top: 8px !important;
+  display: block !important;
+  pointer-events: auto !important;
+}
+
+.framer-v6pz5o .framer-wkqniw-container {
+  width: 160px !important;
+  height: 44px !important;
+  display: block !important;
+}
+
+.framer-v6pz5o a.framer-1f60zpj {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 160px !important;
+  height: 44px !important;
+  padding: 0 16px !important;
+  box-sizing: border-box !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  background-color: transparent !important;
+  text-decoration: none !important;
+  position: relative !important;
+  overflow: visible !important;
+  cursor: pointer !important;
+  transition: border-color 0.2s ease, background-color 0.2s ease !important;
+}
+
+.framer-v6pz5o a.framer-1f60zpj:hover {
+  border-color: #FFFFFF !important;
+  background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.framer-v6pz5o .framer-lp51y5 {
+  position: static !important;
+  transform: none !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.framer-v6pz5o .framer-lp51y5 p,
+.framer-v6pz5o .framer-lp51y5 p.framer-text {
+  font-family: "GT Flexa Mono Trial", monospace !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.1em !important;
+  color: #FFFFFF !important;
+  text-transform: uppercase !important;
+  margin: 0 !important;
+  line-height: 1 !important;
+}
+
+.framer-v6pz5o .framer-1igay5b {
+  position: static !important;
+  width: 12px !important;
+  height: 12px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: #FFFFFF !important;
+  fill: #FFFFFF !important;
+  margin-left: auto !important;
+}
+
+.toolkit-github-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 154px !important;
+  height: 42px !important;
+  padding: 0 16px !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  border-radius: 0px !important;
+  background-color: transparent !important;
+  color: #FFFFFF !important;
+  text-decoration: none !important;
+  font-family: "GT Flexa Mono Trial", monospace !important;
+  font-size: 11px !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
+  transition: all 0.2s ease !important;
+  box-sizing: border-box !important;
+  cursor: pointer !important;
+}
+
+.toolkit-github-btn:hover {
+  border-color: #FFFFFF !important;
+  background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.toolkit-github-btn span {
+  color: #FFFFFF !important;
+  font-family: inherit !important;
+  font-size: 11px !important;
+  letter-spacing: 0.1em !important;
+}
+
+.toolkit-github-btn svg {
+  width: 12px !important;
+  height: 12px !important;
+  stroke: #FFFFFF !important;
+  fill: none !important;
+  stroke-width: 1.3 !important;
+  flex-shrink: 0 !important;
+}
+
+/* Right Skills Track & Items (Sticky side-by-side with Left, NO excessive vertical void) */
+.framer-8fj3A .framer-tz5l3o,
+.framer-tz5l3o {
+  position: sticky !important;
+  top: 0 !important;
+  height: 100vh !important;
+  width: 48% !important;
+  max-width: 540px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  padding: 100px 0 40px 0 !important;
+  box-sizing: border-box !important;
+  z-index: 6 !important;
+  pointer-events: auto !important;
+}
+
+.framer-s9bwad,
+.skills-scroll-list {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  gap: clamp(12px, 1.8vh, 18px) !important;
+}
+
+.skill-item {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: baseline !important;
+  gap: 16px !important;
+  opacity: 0.25;
+  filter: blur(1.5px);
+  transform: translateX(0);
+  transition: opacity 0.25s cubic-bezier(0.16, 1, 0.3, 1), filter 0.25s cubic-bezier(0.16, 1, 0.3, 1), transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: default;
+  will-change: opacity, filter, transform;
+  padding: 2px 0 !important;
+}
+
+.skill-item.is-focused,
+.skill-item:hover {
+  opacity: 1 !important;
+  filter: blur(0px) !important;
+  transform: translateX(12px) !important;
+}
+
+.skill-tag {
+  font-family: "GT Flexa Mono Trial", monospace !important;
+  font-size: 11px !important;
+  letter-spacing: 0.1em !important;
+  color: rgba(255, 255, 255, 0.35) !important;
+  transition: color 0.25s ease !important;
+  min-width: 20px !important;
+}
+
+.skill-item.is-focused .skill-tag,
+.skill-item:hover .skill-tag {
+  color: #FF4C24 !important;
+}
+
+.skill-name {
+  font-family: "Suisse Int'l", "Suisse Int'l Regular", sans-serif !important;
+  font-size: clamp(24px, 2.8vw, 38px) !important;
+  font-weight: 400 !important;
+  letter-spacing: -0.025em !important;
+  line-height: 1.15 !important;
+  color: #FFFFFF !important;
+  white-space: nowrap !important;
+}
+
+@media (max-width: 960px) {
+
+  .framer-8fj3A .framer-1b3t791,
+  .framer-1b3t791 {
+    flex-direction: column !important;
+    height: auto !important;
+    padding: 40px 20px 80px 20px !important;
+  }
+
+  .framer-8fj3A .framer-186ihio,
+  .framer-186ihio {
+    position: relative !important;
+    height: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .framer-8fj3A .framer-tz5l3o,
+  .framer-tz5l3o {
+    position: relative !important;
+    height: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 40px 0 0 0 !important;
+  }
+
+  .skill-item {
+    opacity: 1 !important;
+    filter: none !important;
+    transform: none !important;
+  }
+
+  .skill-name {
+    white-space: normal !important;
+  }
+}
+
+/* ============================================================================
+   MY JOURNEY SECTION STYLING
+   ============================================================================ */
+.framer-e1ipcw {
+  background-color: #000000 !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+.framer-5z8hzx h3,
+.framer-18zpv0k h3,
+.framer-11461ds h3,
+.framer-x2gg6t h3,
+.framer-4w46qo h3 {
+  font-family: "Suisse Int'l", "Suisse Int'l Regular", sans-serif !important;
+  color: #FFFFFF !important;
+  font-size: clamp(44px, 5.5vw, 76px) !important;
+  line-height: 1.05 !important;
+  letter-spacing: -0.03em !important;
+  font-weight: 400 !important;
+  white-space: normal !important;
+  word-break: break-word !important;
+  text-align: center !important;
+}
+
+.framer-1j4ylf0 p,
+.framer-1nt067b p,
+.framer-dbrsu7 p,
+.framer-11l5x41 p,
+.framer-1ihrxuw p {
+  font-family: "GT Flexa Mono Trial", monospace !important;
+  color: rgba(255, 255, 255, 0.76) !important;
+  --framer-text-color: rgba(255, 255, 255, 0.76) !important;
+  --extracted-r6o4lv: rgba(255, 255, 255, 0.76) !important;
+  line-height: 1.6 !important;
+  letter-spacing: 0.04em !important;
+}
+
+.framer-18xlvzz p,
+.framer-17cx8kv p,
+.framer-1guuqyp p,
+.framer-o0j3yw p,
+.framer-1rkco17 p {
+  color: #FF4C24 !important;
+  font-family: "GT Flexa Mono Trial", monospace !important;
+  font-weight: 500 !important;
+}
