@@ -465,10 +465,9 @@
     box-sizing: border-box !important;
   }
 
-  .framer-8fj3A .framer-1onfi0k > .ssr-variant {
+  .framer-8fj3A .framer-1onfi0k > .ssr-variant,
+  .framer-8fj3A .framer-h1clxc > .ssr-variant {
     width: 100% !important;
-    display: flex !important;
-    justify-content: center !important;
   }
 
   .framer-8fj3A .framer-129ec0v,
@@ -481,6 +480,7 @@
     top: auto !important;
     left: auto !important;
     right: auto !important;
+    margin: 0 auto !important;
     width: min(320px, 100%) !important;
     height: auto !important;
     min-height: 240px !important;
@@ -1076,25 +1076,35 @@
   .framer-8fj3A .framer-tz5l3o,
   .framer-tz5l3o {
     position: relative !important;
-    height: auto !important;
-    margin-top: 48px !important;
+    height: 280px !important;
+    margin-top: 32px !important;
     margin-left: 0 !important;
     width: 100% !important;
     max-width: 100% !important;
     padding: 0 !important;
-    -webkit-mask-image: none !important;
-    mask-image: none !important;
+    overflow: hidden !important;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%) !important;
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%) !important;
   }
 
   .framer-s9bwad,
   .skills-scroll-list {
-    transform: none !important;
     gap: 18px !important;
+    animation: skills-mobile-scroll 16s linear infinite !important;
   }
 
   .skill-name {
     font-size: clamp(32px, 8vw, 48px) !important;
     white-space: normal !important;
+  }
+}
+
+@keyframes skills-mobile-scroll {
+  0% {
+    transform: translate3d(0, 220px, 0);
+  }
+  100% {
+    transform: translate3d(0, calc(-100% + 40px), 0);
   }
 }
 
