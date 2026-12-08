@@ -595,7 +595,19 @@
 
 @media (max-width: 960px) {
   .bio-bg-layer {
-    opacity: 0.5 !important;
+    opacity: 0.92 !important;
+  }
+
+  .bio-bg-layer img {
+    object-position: 44% center !important;
+  }
+
+  .framer-8fj3A .framer-p4trsb,
+  .framer-8fj3A .framer-1p4trsb,
+  .framer-1p4trsb {
+    padding: 64px 20px !important;
+    justify-content: center !important;
+    min-height: 76svh !important;
   }
 }
 
@@ -3747,7 +3759,7 @@
   }
 
   .framer-8fj3A .framer-13t0uuc {
-    padding: 84px 16px 0 !important;
+    padding: 0 !important;
     width: 100% !important;
     box-sizing: border-box !important;
   }
